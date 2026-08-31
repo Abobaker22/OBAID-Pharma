@@ -1,0 +1,17 @@
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+}
+
+<div style="background-color: var(--brand-primary); color: white; padding: 0.75rem 1rem;">
+    <div class="container d-flex justify-content-@(isAr ? "start" : "end") align-items-center">
+        <span class="small me-3" style="margin-right: @(isAr ? "auto" : "1rem"); margin-left: @(isAr ? "1rem" : "auto");">
+            👤 @User.Identity?.Name
+        </span>
+        <form method="post" asp-controller="Account" asp-action="Logout" asp-area="Admin" style="display: inline;">
+            @Html.AntiForgeryToken()
+            <button type="submit" class="btn btn-sm btn-brand-outline" style="color: white; border-color: white; padding: 0.4rem 0.8rem; font-size: 0.85rem;">
+                @(isAr ? "خروج" : "Logout")
+            </button>
+        </form>
+    </div>
+</div>

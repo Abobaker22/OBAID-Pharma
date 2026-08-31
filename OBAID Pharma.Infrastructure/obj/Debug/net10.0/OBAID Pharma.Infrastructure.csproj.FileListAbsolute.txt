@@ -1,0 +1,22 @@
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.AssemblyInfo.cs
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.csproj.CoreCompileInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\bin\Debug\net10.0\OBAID Pharma.Infrastructure.deps.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\bin\Debug\net10.0\OBAID Pharma.Infrastructure.runtimeconfig.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\bin\Debug\net10.0\OBAID Pharma.Infrastructure.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\bin\Debug\net10.0\OBAID Pharma.Infrastructure.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\bin\Debug\net10.0\OBAID Pharma.Core.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\bin\Debug\net10.0\OBAID Pharma.Core.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.csproj.AssemblyReference.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.AssemblyInfoInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.AssemblyInfo.cs
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.csproj.CoreCompileInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Ph.3219BB0D.Up2Date
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\refint\OBAID Pharma.Infrastructure.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\OBAID Pharma.Infrastructure.genruntimeconfig.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Infrastructure\obj\Debug\net10.0\ref\OBAID Pharma.Infrastructure.dll

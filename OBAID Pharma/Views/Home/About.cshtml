@@ -1,0 +1,245 @@
+@using Microsoft.Extensions.Localization
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "عن الشركة" : "About Us";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Hero Section -->
+    <section class="mb-5">
+        <div class="bg-light p-5 rounded">
+            <h1 class="display-4">@(isAr ? "عن OBAID Pharma" : "About OBAID Pharma")</h1>
+            <p class="lead">
+                @(isAr 
+                    ? "شركة رائدة في تصنيع الأدوية والفيتامينات ومستحضرات التجميل عالية الجودة" 
+                    : "A leading manufacturer of high-quality medicines, vitamins, and cosmetics")
+            </p>
+        </div>
+    </section>
+
+    <!-- Company Story -->
+    <section class="mb-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <h2>@(isAr ? "قصتنا" : "Our Story")</h2>
+                <p>
+                    @(isAr 
+                        ? "تأسست OBAID Pharma برؤية واضحة: توفير منتجات صيدلانية وصحية موثوقة وآمنة لخدمة الجمهور من خلال شبكة الصيدليات المتخصصة. مع سنوات من الخبرة والالتزام بالجودة، أصبحنا الخيار الموثوق به لأكثر من 200 صيدلية في مصر." 
+                        : "OBAID Pharma was founded with a clear vision: to provide reliable and safe pharmaceutical and health products to serve the public through specialized pharmacy networks. With years of experience and a commitment to quality, we have become the trusted choice for over 200 pharmacies across Egypt.")
+                </p>
+                <p>
+                    @(isAr 
+                        ? "نحن نؤمن بأن الجودة لا تُساوم عليها. كل منتج يخرج من مصانعنا يمر بفحوصات صارمة ويتوافق مع أعلى معايير الصناعة الدولية." 
+                        : "We believe quality is non-negotiable. Every product manufactured in our facilities undergoes rigorous testing and complies with the highest international industry standards.")
+                </p>
+            </div>
+            <div class="col-lg-4">
+                <!-- By The Numbers Sidebar -->
+                <div class="card" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new);">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">@(isAr ? "حقائق عنا" : "By The Numbers")</h5>
+                        <div class="mb-3">
+                            <h3 style="color: var(--primary);">200+</h3>
+                            <p class="mb-0">@(isAr ? "صيدلية شريكة" : "Partner Pharmacies")</p>
+                        </div>
+                        <hr />
+                        <div class="mb-3">
+                            <h3 style="color: var(--primary);">20+</h3>
+                            <p class="mb-0">@(isAr ? "سنة من الخبرة" : "Years of Experience")</p>
+                        </div>
+                        <hr />
+                        <div>
+                            <h3 style="color: var(--primary);">1000+</h3>
+                            <p class="mb-0">@(isAr ? "منتج" : "Products")</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="mb-5">
+        <h2>@(isAr ? "مهمتنا والقيم" : "Our Mission & Values")</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="color: var(--primary);">
+                            <i class="bi bi-bullseye" style="margin-right: 0.5rem;"></i>
+                            @(isAr ? "مهمتنا" : "Our Mission")
+                        </h5>
+                        <p class="card-text">
+                            @(isAr 
+                                ? "توفير أدوية وفيتامينات ومستحضرات تجميل آمنة وفعالة بأسعار منافسة لتحسين صحة وجودة حياة المرضى من خلال شركائنا في الصيدليات." 
+                                : "To deliver safe and effective medicines, vitamins, and cosmetics at competitive prices to improve patient health and quality of life through our pharmacy partners.")
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="color: var(--primary);">
+                            <i class="bi bi-star" style="margin-right: 0.5rem;"></i>
+                            @(isAr ? "قيمنا" : "Our Values")
+                        </h5>
+                        <ul class="mb-0">
+                            <li>@(isAr ? "الجودة والامتياز" : "Quality & Excellence")</li>
+                            <li>@(isAr ? "الأمان والموثوقية" : "Safety & Reliability")</li>
+                            <li>@(isAr ? "الابتكار المستمر" : "Continuous Innovation")</li>
+                            <li>@(isAr ? "العمل الجماعي والشراكة" : "Teamwork & Partnership")</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Make -->
+    <section class="mb-5">
+        <h2>@(isAr ? "ما الذي ننتجه" : "What We Make")</h2>
+        <p>
+            @(isAr 
+                ? "نحن متخصصون في تصنيع ثلاث فئات رئيسية من المنتجات:" 
+                : "We specialize in manufacturing three main categories of products:")
+        </p>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="card" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body text-center">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-capsule"></i>
+                        </div>
+                        <h5 class="card-title">@(isAr ? "الأدوية" : "Medicines")</h5>
+                        <p class="card-text">
+                            @(isAr 
+                                ? "أدوية قوية وفعالة لعلاج الأمراض المختلفة." 
+                                : "Powerful and effective medicines for treating various diseases.")
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body text-center">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-heart-pulse"></i>
+                        </div>
+                        <h5 class="card-title">@(isAr ? "الفيتامينات" : "Vitamins")</h5>
+                        <p class="card-text">
+                            @(isAr 
+                                ? "مكملات غذائية شاملة لدعم الصحة والعافية." 
+                                : "Comprehensive nutritional supplements to support health and wellness.")
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body text-center">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-droplet"></i>
+                        </div>
+                        <h5 class="card-title">@(isAr ? "مستحضرات التجميل" : "Cosmetics")</h5>
+                        <p class="card-text">
+                            @(isAr 
+                                ? "منتجات تجميل طبيعية وآمنة للعناية بالجلد والشعر." 
+                                : "Natural and safe cosmetic products for skin and hair care.")
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get in Touch -->
+    <section class="bg-light p-5 rounded">
+        <h2>@(isAr ? "تواصل معنا" : "Get in Touch")</h2>
+        <p class="mb-4">
+            @(isAr 
+                ? "هل لديك أسئلة أو تريد التعاون معنا؟ نحن هنا للمساعدة." 
+                : "Have questions or want to partner with us? We're here to help.")
+        </p>
+        <div class="row">
+            <div class="col-lg-6">
+                <!-- Contact Card -->
+                <div class="card" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); padding: 2rem;">
+                    <!-- Email -->
+                    <div class="mb-4 d-flex align-items-start gap-3">
+                        <div style="font-size: 1.5rem; color: var(--primary); flex-shrink: 0;">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">@(isAr ? "البريد الإلكتروني" : "Email")</h6>
+                            <p class="mb-0">
+                                <a href="mailto:info@obaidpharma.com" style="color: var(--primary); text-decoration: none;">
+                                    info@obaidpharma.com
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="mb-4 d-flex align-items-start gap-3">
+                        <div style="font-size: 1.5rem; color: var(--primary); flex-shrink: 0;">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">@(isAr ? "الهاتف" : "Phone")</h6>
+                            <p class="mb-0">
+                                <a href="tel:+201001234567" style="color: var(--primary); text-decoration: none;">
+                                    +20 100 123 4567
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Address -->
+                    <div class="d-flex align-items-start gap-3">
+                        <div style="font-size: 1.5rem; color: var(--primary); flex-shrink: 0;">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">@(isAr ? "العنوان" : "Address")</h6>
+                            <p class="mb-0">
+                                @(isAr 
+                                    ? "القاهرة، مصر" 
+                                    : "Cairo, Egypt")
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="mt-5 text-center">
+        <h3>@(isAr ? "هل أنت صيدلية تبحث عن شريك موثوق؟" : "Are you a pharmacy looking for a trusted partner?")</h3>
+        <p class="mb-4">
+            @(isAr 
+                ? "تصفح منتجاتنا الكاملة واتصل بنا للحصول على أسعار خاصة." 
+                : "Browse our complete product range and contact us for special pricing.")
+        </p>
+        <a asp-controller="Products" asp-action="Index" class="btn btn-primary btn-lg">
+            @(isAr ? "عرض المنتجات" : "View Products")
+        </a>
+    </section>
+
+</div>
+
+<!-- CSS for hover effects -->
+<style>
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md-new) !important;
+    }
+</style>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OBAID Pharma.Core/OBAID Pharma.Core.csproj" />
+  <Project Path="OBAID Pharma.Infrastructure/OBAID Pharma.Infrastructure.csproj" />
+  <Project Path="OBAID Pharma/OBAID Pharma.Web.csproj" />
+</Solution>

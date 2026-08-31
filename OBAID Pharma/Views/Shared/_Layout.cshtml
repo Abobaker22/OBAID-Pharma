@@ -1,0 +1,164 @@
+﻿@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+}
+<!DOCTYPE html>
+<html lang="@(isAr ? "ar" : "en")" dir="@(isAr ? "rtl" : "ltr")">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - OBAID_Pharma</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/OBAID_Pharma.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <!-- Navbar - Removed top language switcher, keeping only one inside navbar -->
+        <nav class="navbar navbar-expand-lg navbar-brand-custom sticky-top py-3" id="mainNavbar">
+            <div class="container">
+                <a class="navbar-brand fw-bold" asp-area="" asp-controller="Home" asp-action="Index" style="color: var(--brand-primary); font-size:1.4rem;">
+                    OBAID Pharma
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">@(isAr ? "الرئيسية" : "Home")</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-controller="Home" asp-action="About">@(isAr ? "من نحن" : "About")</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-controller="Products" asp-action="Index">@(isAr ? "المنتجات" : "Products")</a></li>
+                        
+                        <!-- Visual separator before Admin link -->
+                        @if (User?.Identity?.IsAuthenticated == true && User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item" style="border-@(isAr ? "right" : "left"): 1px solid var(--border); padding-@(isAr ? "right" : "left"): 1rem; margin-@(isAr ? "right" : "left"): 0.5rem;"></li>
+                            <li class="nav-item">
+                                <a class="nav-link fw-bold" href="@Url.Content("~/Admin")" style="color: var(--secondary);">
+                                    ⚙️ @(isAr ? "Admin" : "Admin")
+                                </a>
+                            </li>
+                        }
+                        
+                        <!-- Language Switcher (only one, on the right) -->
+                        <li class="nav-item">@await Html.PartialAsync("_LanguageSwitcher")</li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- Rebuilt Footer -->
+    <footer class="mt-5 pt-5" style="background-color: #0F1F33; color: #E8EAED;">
+        <div class="container">
+            <!-- Footer Content: 3-4 Columns -->
+            <div class="row mb-5">
+                <!-- Column 1: Brand -->
+                <div class="col-md-3 col-sm-6 mb-4 mb-md-0">
+                    <h5 style="color: var(--primary); font-weight: 700; margin-bottom: 1rem;">OBAID Pharma</h5>
+                    <p class="small mb-3">
+                        @(isAr 
+                            ? "شركة رائدة في تصنيع الأدوية والفيتامينات ومستحضرات التجميل عالية الجودة" 
+                            : "A leading manufacturer of high-quality medicines, vitamins, and cosmetics")
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="col-md-3 col-sm-6 mb-4 mb-md-0">
+                    <h5 style="color: var(--primary); font-weight: 700; margin-bottom: 1rem;">
+                        @(isAr ? "الروابط السريعة" : "Quick Links")
+                    </h5>
+                    <ul class="list-unstyled" style="font-size: 0.95rem;">
+                        <li class="mb-2">
+                            <a href="@Url.Action("Index", "Home", new { area = "" })" style="color: #E8EAED; text-decoration: none;">
+                                @(isAr ? "الرئيسية" : "Home")
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="@Url.Action("About", "Home", new { area = "" })" style="color: #E8EAED; text-decoration: none;">
+                                @(isAr ? "من نحن" : "About")
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="@Url.Action("Index", "Products", new { area = "" })" style="color: #E8EAED; text-decoration: none;">
+                                @(isAr ? "المنتجات" : "Products")
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact Info -->
+                <div class="col-md-3 col-sm-6 mb-4 mb-md-0">
+                    <h5 style="color: var(--primary); font-weight: 700; margin-bottom: 1rem;">
+                        @(isAr ? "تواصل معنا" : "Contact")
+                    </h5>
+                    <ul class="list-unstyled" style="font-size: 0.95rem;">
+                        <li class="mb-2">
+                            <strong>@(isAr ? "البريد الإلكتروني:" : "Email:")</strong><br />
+                            <a href="mailto:info@obaidpharma.com" style="color: #E8EAED; text-decoration: none;">
+                                info@obaidpharma.com
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <strong>@(isAr ? "الهاتف:" : "Phone:")</strong><br />
+                            <a href="tel:+201001234567" style="color: #E8EAED; text-decoration: none;">
+                                +20 100 123 4567
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <strong>@(isAr ? "العنوان:" : "Address:")</strong><br />
+                            <span style="color: #E8EAED;">
+                                @(isAr ? "القاهرة، مصر" : "Cairo, Egypt")
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: (Optional spacing for 4-column layout on large screens) -->
+                <div class="col-md-3 col-sm-6 mb-4 mb-md-0"></div>
+            </div>
+
+            <!-- Footer Bottom: Copyright & Privacy Link -->
+            <div style="border-top: 1px solid rgba(232, 234, 237, 0.2); padding-top: 1.5rem; padding-bottom: 1.5rem;">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="mb-0 small" style="color: #8B92A0;">
+                            &copy; 2026 OBAID Pharma. @(isAr ? "جميع الحقوق محفوظة." : "All rights reserved.")
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a asp-area="" asp-controller="Home" asp-action="Privacy" style="color: #8B92A0; text-decoration: none; font-size: 0.9rem;">
+                            @(isAr ? "سياسة الخصوصية" : "Privacy")
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    
+    <!-- Navbar scroll shadow effect -->
+    <script>
+        const navbar = document.getElementById('mainNavbar');
+        if (navbar) {
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 10) {
+                    navbar.style.boxShadow = 'var(--shadow-sm-new)';
+                } else {
+                    navbar.style.boxShadow = 'none';
+                }
+            });
+        }
+    </script>
+    
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

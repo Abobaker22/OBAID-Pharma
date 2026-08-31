@@ -1,0 +1,137 @@
+﻿@using Microsoft.EntityFrameworkCore
+@using OBAID_Pharma.Infrastructure.Data
+@inject AppDbContext DbContext
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    var categories = await DbContext.Categories.Include(c => c.Products).ToListAsync();
+}
+<div dir="@(isAr ? "rtl" : "ltr")">
+
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Hero -->
+    <section class="py-5" style="background: linear-gradient(135deg, var(--brand-secondary), var(--brand-primary));">
+        <div class="container py-5 text-center">
+            <h1 class="display-4 fw-bold mb-3" style="color: white;">OBAID Pharma</h1>
+            <p class="lead mb-4" style="max-width: 640px; margin-inline: auto; color: white;">
+                @(isAr
+                    ? "نصنع أدوية وفيتامينات ومستحضرات تجميل عالية الجودة، ونثق بها أكثر من 200 صيدلية"
+                    : "Manufacturing quality medicine, vitamins, and cosmetics — trusted by 200+ pharmacies")
+            </p>
+            <a asp-controller="Products" asp-action="Index" class="btn btn-outline-light" style="border-width: 2px; font-weight: 600;">
+                @(isAr ? "تصفح المنتجات" : "Browse Products")
+            </a>
+        </div>
+    </section>
+
+    <!-- Trust strip / Stat Cards -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <!-- Partner Pharmacies -->
+                <div class="col-md-3 col-6">
+                    <div class="card-elevated p-4 h-100" style="border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <h2 class="mb-0" style="color: var(--primary);">200+</h2>
+                        <p class="text-muted mb-0 mt-2">@(isAr ? "صيدلية شريكة" : "Partner Pharmacies")</p>
+                    </div>
+                </div>
+
+                <!-- Quality Assured -->
+                <div class="col-md-3 col-6">
+                    <div class="card-elevated p-4 h-100" style="border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-patch-check"></i>
+                        </div>
+                        <h2 class="mb-0" style="color: var(--primary);">✓</h2>
+                        <p class="text-muted mb-0 mt-2">@(isAr ? "جودة مضمونة" : "Quality Assured")</p>
+                    </div>
+                </div>
+
+                <!-- Product Categories -->
+                <div class="col-md-3 col-6">
+                    <div class="card-elevated p-4 h-100" style="border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-grid-3x3-gap"></i>
+                        </div>
+                        <h2 class="mb-0" style="color: var(--primary);">@categories.Count</h2>
+                        <p class="text-muted mb-0 mt-2">@(isAr ? "تصنيفات المنتجات" : "Product Categories")</p>
+                    </div>
+                </div>
+
+                <!-- Competitive Pricing -->
+                <div class="col-md-3 col-6">
+                    <div class="card-elevated p-4 h-100" style="border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-currency-exchange"></i>
+                        </div>
+                        <h2 class="mb-0" style="color: var(--primary);">EGP</h2>
+                        <p class="text-muted mb-0 mt-2">@(isAr ? "أسعار تنافسية" : "Competitive Pricing")</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories / What We Produce -->
+    <section class="py-5" style="background: var(--brand-white);">
+        <div class="container">
+            <h2 class="text-center mb-5">@(isAr ? "ماذا ننتج" : "What We Produce")</h2>
+            <div class="row g-4">
+                @foreach (var cat in categories)
+                {
+                    <div class="col-md-4">
+                        <div class="card-elevated p-4 h-100 text-center" style="border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                            <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                                @if ((isAr ? cat.NameAr : cat.NameEn) == "Medicines")
+                                {
+                                    <i class="bi bi-capsule"></i>
+                                }
+                                else if ((isAr ? cat.NameAr : cat.NameEn) == "Cosmetics")
+                                {
+                                    <i class="bi bi-droplet"></i>
+                                }
+                                else
+                                {
+                                    <i class="bi bi-box"></i>
+                                }
+                            </div>
+                            <h4 style="color: var(--primary);">@(isAr ? cat.NameAr : cat.NameEn)</h4>
+                            <p class="text-muted">@cat.Products.Count @(isAr ? "منتج متاح" : "products available")</p>
+                            <a asp-controller="Products" asp-action="Index" asp-route-categoryId="@cat.Id"
+                               class="btn btn-brand mt-2" style="background-color: var(--primary); border: none;">
+                                @(isAr ? "استعرض" : "Explore")
+                            </a>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 text-center" style="background: var(--brand-primary-light); border-radius: var(--radius-lg); margin: 3rem;">
+        <div class="container">
+            <h3 class="mb-3">@(isAr ? "هل أنت صيدلية تبحث عن شريك موثوق؟" : "Are you a pharmacy looking for a trusted partner?")</h3>
+            <a asp-controller="Products" asp-action="Index" class="btn btn-brand" style="background-color: var(--primary); border: none;">
+                @(isAr ? "تصفح كتالوج المنتجات" : "Browse the Product Catalog")
+            </a>
+        </div>
+    </section>
+
+</div>
+
+<!-- CSS for hover effect on stat cards and category cards -->
+<style>
+    .card-elevated {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-elevated:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md-new);
+    }
+</style>

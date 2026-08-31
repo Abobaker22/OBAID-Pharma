@@ -1,0 +1,162 @@
+:root {
+    --brand-primary: #0B6E4F; /* deep pharma green */
+    --brand-primary-light: #E8F5EF;
+    --brand-secondary: #1B4B91; /* trust blue */
+    --brand-secondary-light: #EAF1FB;
+    --brand-accent: #2FB57C; /* accent green for CTAs */
+    --brand-dark: #14213D; /* headings / nav */
+    --brand-gray: #6B7280;
+    --brand-light-bg: #F7FAF9;
+    --brand-white: #FFFFFF;
+    --radius: 12px;
+    --shadow-sm: 0 2px 8px rgba(20, 33, 61, 0.06);
+    --shadow-md: 0 8px 24px rgba(20, 33, 61, 0.10);
+
+    /* Phase 1: New Design Tokens (not yet applied) */
+    --primary: #1B7A4D;       /* pharma green — CTAs, active states, brand */
+    --primary-dark: #145C3A;
+    --secondary: #1B4F91;     /* logo blue — secondary actions, links */
+    --accent-leaf: #4CAF50;   /* icon accents only */
+    --background: #F7F9FA;
+    --surface: #FFFFFF;
+    --text: #1A2B3C;
+    --muted: #6B7785;
+    --border: #E2E6EA;
+    --danger: #D64545;
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --shadow-sm-new: 0 1px 3px rgba(0,0,0,.06);
+    --shadow-md-new: 0 4px 16px rgba(0,0,0,.08);
+}
+
+body {
+    font-family: "Segoe UI", "Cairo", -apple-system, sans-serif;
+    color: var(--brand-dark);
+    background-color: var(--brand-light-bg);
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+
+.btn-brand {
+    background-color: var(--brand-accent);
+    border: none;
+    color: white;
+    padding: 0.75rem 1.75rem;
+    border-radius: var(--radius);
+    font-weight: 600;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+    .btn-brand:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md);
+        color: white;
+    }
+
+.btn-brand-outline {
+    background-color: transparent;
+    border: 2px solid var(--brand-white);
+    color: var(--brand-white);
+    padding: 0.7rem 1.7rem;
+    border-radius: var(--radius);
+    font-weight: 600;
+}
+
+    .btn-brand-outline:hover {
+        background-color: var(--brand-white);
+        color: var(--brand-primary);
+    }
+
+.card-elevated {
+    background: var(--brand-white);
+    border: none;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .card-elevated:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md);
+    }
+
+/* Homepage specific styles */
+.stat-card {
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm-new);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: var(--surface);
+}
+
+    .stat-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md-new);
+    }
+
+.category-card {
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm-new);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: var(--surface);
+}
+
+    .category-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md-new);
+    }
+
+.btn-brand {
+    background-color: var(--primary);
+    border: none;
+    color: white;
+    padding: 0.75rem 1.75rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+    .btn-brand:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md-new);
+        color: white;
+        background-color: var(--primary-dark);
+    }
+
+/* CTA Section */
+.cta-section {
+    border-radius: var(--radius-lg);
+    padding: 3rem;
+}
+
+.navbar-brand-custom {
+    background-color: var(--brand-white) !important;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.3s ease;
+}
+
+    .navbar-brand-custom .nav-link {
+        color: var(--brand-dark) !important;
+        font-weight: 500;
+    }
+
+        .navbar-brand-custom .nav-link:hover,
+        .navbar-brand-custom .nav-link.active {
+            color: var(--brand-primary) !important;
+        }
+
+/* Footer Styling */
+footer {
+    margin-top: 5rem;
+}
+
+footer a {
+    transition: color 0.2s ease;
+}
+
+footer a:hover {
+    color: var(--primary) !important;
+}

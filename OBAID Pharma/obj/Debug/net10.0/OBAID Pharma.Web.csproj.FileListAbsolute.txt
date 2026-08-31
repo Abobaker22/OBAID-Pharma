@@ -1,0 +1,352 @@
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\appsettings.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.staticwebassets.runtime.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.staticwebassets.endpoints.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.exe
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.deps.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.runtimeconfig.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.dll
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.pdb
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ar\OBAID Pharma.Web.resources.dll
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\en\OBAID Pharma.Web.resources.dll
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\EmbeddedAttribute.cs
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID_Pharma.Resources.Views.Products.Index.ar.resources
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID_Pharma.Resources.Views.Products.Index.en.resources
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.csproj.GenerateResource.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.AssemblyInfoInputs.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.AssemblyInfo.cs
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.RazorAssemblyInfo.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.RazorAssemblyInfo.cs
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\ar\OBAID Pharma.Web.resources.dll
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\en\OBAID Pharma.Web.resources.dll
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\scopedcss\bundle\OBAID Pharma.Web.styles.css
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\scopedcss\projectbundle\OBAID Pharma.Web.bundle.scp.css
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\vyzaufna7r-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uqu6zghi0r-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\i4l8hzqnz3-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\xfgi2xdi4b-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\xdt1p4s26q-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\vpyzqumdih-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\4u4aek3x89-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\7wi0kxpzvv-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\eg28wrxkr3-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\tcj6t7amf3-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\6jpb2kmgxy-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\wz5p8cdr5v-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0ie77vywe0-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\99lxtciu7y-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\dhmfs13x0a-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ombtzvkpos-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\53jgmv0gr5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\5o5xrc4lzm-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ix3w349l6u-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\g55e939ont-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\zq9eljv2b9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\4lcqvh7m50-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0saci5kqgz-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\dfr4umpmke-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\hy5mjidgv9-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\i65c4g3ono-{0}-06098lyss8-06098lyss8.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\jja6qlulj1-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uudg4rup7j-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uii96s25u7-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0ssktzmljn-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\3wfzs6b6kt-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\1sv0yvmygw-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ikkc006ue1-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\jhq1nn0i1o-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\t8ivww6sui-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\f1huhc6t5i-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\kwybx8ntm8-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\plufypleb7-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\dnlegq989p-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\negygs3qg3-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\t68fo8xcir-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\wj6mk4fgzt-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\bov4hp8xu8-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\39rsbkpvol-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\9ligg2me61-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\h62h39rcea-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\b0mpfbia89-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\mdakqjp9ly-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\hliyk9h8es-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\qxuises895-{0}-356vix0kms-356vix0kms.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\hfmt3fkxjv-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\08lglksj26-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\n8lpgxi0bx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\z7d3edexbc-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\33p8tce13f-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\bta573ukth-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\diuj6dzgs5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uam55b075w-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\xd9kysbpw5-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\z0rkbcaod5-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ch773mupyb-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\1ir7vbntkv-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\fiylbw7itv-{0}-f7fxoh55ae-f7fxoh55ae.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\pugvicz8d9-{0}-68qhiysw0j-68qhiysw0j.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\l2ychod8ih-{0}-fkaolooz3i-fkaolooz3i.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0qjv5nsph5-{0}-fkaolooz3i-fkaolooz3i.gz
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.dll
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\refint\OBAID Pharma.Web.dll
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.pdb
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.genruntimeconfig.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\ref\OBAID Pharma.Web.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\appsettings.Development.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\appsettings.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.staticwebassets.runtime.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.staticwebassets.endpoints.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.exe
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.deps.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.runtimeconfig.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Web.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ar\OBAID Pharma.Web.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\en\OBAID Pharma.Web.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Azure.Core.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Azure.Identity.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Humanizer.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Identity.Client.Broker.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.Identity.Client.NativeInterop.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.ClientModel.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.CodeDom.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Memory.Data.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\linux-x64\native\libmsalruntime.so
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\osx-arm64\native\msalruntime_arm64.dylib
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\osx-x64\native\msalruntime.dylib
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Core.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Infrastructure.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Core.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma\bin\Debug\net10.0\OBAID Pharma.Infrastructure.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.csproj.AssemblyReference.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID_Pharma.Web.Resources.Views.Products.Index.ar.resources
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID_Pharma.Web.Resources.Views.Products.Index.en.resources
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.csproj.GenerateResource.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.AssemblyInfoInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.AssemblyInfo.cs
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.csproj.CoreCompileInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.RazorAssemblyInfo.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.RazorAssemblyInfo.cs
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\ar\OBAID Pharma.Web.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\en\OBAID Pharma.Web.resources.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\scopedcss\bundle\OBAID Pharma.Web.styles.css
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\scopedcss\projectbundle\OBAID Pharma.Web.bundle.scp.css
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uqu6zghi0r-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\i4l8hzqnz3-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\xfgi2xdi4b-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\xdt1p4s26q-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\vpyzqumdih-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\4u4aek3x89-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\7wi0kxpzvv-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\eg28wrxkr3-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\tcj6t7amf3-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\6jpb2kmgxy-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\wz5p8cdr5v-{0}-ub07r2b239-ub07r2b239.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0ie77vywe0-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\99lxtciu7y-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\dhmfs13x0a-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ombtzvkpos-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\53jgmv0gr5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\5o5xrc4lzm-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ix3w349l6u-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\g55e939ont-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\zq9eljv2b9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\4lcqvh7m50-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0saci5kqgz-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\dfr4umpmke-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\hy5mjidgv9-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\i65c4g3ono-{0}-06098lyss8-06098lyss8.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\jja6qlulj1-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uudg4rup7j-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uii96s25u7-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0ssktzmljn-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\3wfzs6b6kt-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\1sv0yvmygw-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ikkc006ue1-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\jhq1nn0i1o-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\t8ivww6sui-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\f1huhc6t5i-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\kwybx8ntm8-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\plufypleb7-{0}-493y06b0oq-493y06b0oq.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\dnlegq989p-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\negygs3qg3-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\t68fo8xcir-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\wj6mk4fgzt-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\bov4hp8xu8-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\39rsbkpvol-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\9ligg2me61-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\h62h39rcea-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\b0mpfbia89-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\mdakqjp9ly-{0}-47otxtyo56-47otxtyo56.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\hliyk9h8es-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\qxuises895-{0}-356vix0kms-356vix0kms.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\hfmt3fkxjv-{0}-83jwlth58m-83jwlth58m.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\08lglksj26-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\n8lpgxi0bx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\z7d3edexbc-{0}-ag7o75518u-ag7o75518u.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\33p8tce13f-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\bta573ukth-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\diuj6dzgs5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\uam55b075w-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\xd9kysbpw5-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\z0rkbcaod5-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\ch773mupyb-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\1ir7vbntkv-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\l2ychod8ih-{0}-fkaolooz3i-fkaolooz3i.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\0qjv5nsph5-{0}-fkaolooz3i-fkaolooz3i.gz
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.build.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.development.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\swae.build.ex.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Ph.8E30FABF.Up2Date
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\refint\OBAID Pharma.Web.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\OBAID Pharma.Web.genruntimeconfig.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\ref\OBAID Pharma.Web.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\خالو محي\OBAID Pharma\OBAID Pharma\obj\Debug\net10.0\compressed\vyzaufna7r-{0}-i5c473z0zj-i5c473z0zj.gz

@@ -1,0 +1,132 @@
+@using OBAID_Pharma.Core.Entities
+@model List<Product>
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "إدارة المنتجات" : "Manage Products";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <!-- Header with Add Button -->
+    <div class="d-flex justify-content-between align-items-center mb-5">
+        <div>
+            <h1 style="color: var(--primary); margin-bottom: 0.5rem;">
+                @(isAr ? "إدارة المنتجات" : "Manage Products")
+            </h1>
+            <p class="text-muted mb-0">
+                @(isAr ? $"إجمالي: {Model.Count} منتج" : $"Total: {Model.Count} products")
+            </p>
+        </div>
+        <a asp-action="Create" class="btn" style="background-color: var(--primary); color: white; border: none; border-radius: var(--radius-md); padding: 0.6rem 1.5rem; font-weight: 500;">
+            <span style="margin-right: 0.5rem;">+</span> @(isAr ? "إضافة منتج جديد" : "Add New Product")
+        </a>
+    </div>
+
+    <!-- Empty State -->
+    @if (Model.Count == 0)
+    {
+        <div class="card p-5 text-center" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new);">
+            <div style="font-size: 3rem; color: var(--muted); margin-bottom: 1rem;">📦</div>
+            <h4 style="color: var(--text); margin-bottom: 1rem;">
+                @(isAr ? "لا توجد منتجات" : "No Products Found")
+            </h4>
+            <p class="text-muted mb-4">
+                @(isAr ? "ابدأ بإضافة منتج جديد إلى الكتالوج" : "Start by adding a new product to your catalog")
+            </p>
+            <a asp-action="Create" class="btn" style="background-color: var(--primary); color: white; border: none; border-radius: var(--radius-md); display: inline-block; padding: 0.6rem 1.5rem; font-weight: 500;">
+                @(isAr ? "إنشاء أول منتج" : "Create First Product")
+            </a>
+        </div>
+    }
+    else
+    {
+        <!-- Search Input -->
+        <div class="mb-4">
+            <input type="text" id="searchInput" class="form-control" placeholder="@(isAr ? "ابحث عن المنتجات..." : "Search products...")" style="border: 1px solid var(--border); border-radius: var(--radius-md); padding: 0.7rem 1rem; max-width: 400px;" />
+        </div>
+
+        <!-- Products Table Card -->
+        <div class="card" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); overflow: hidden;">
+            <div class="table-responsive">
+                <table class="table table-hover mb-0" id="productsTable">
+                    <thead style="background-color: var(--background); border-bottom: 2px solid var(--border);">
+                        <tr>
+                            <th style="color: var(--primary); font-weight: 600; width: 60px; padding: 1rem;">
+                                @(isAr ? "صورة" : "Image")
+                            </th>
+                            <th style="color: var(--primary); font-weight: 600; padding: 1rem;">
+                                @(isAr ? "الاسم" : "Name")
+                            </th>
+                            <th style="color: var(--primary); font-weight: 600; padding: 1rem;">
+                                @(isAr ? "الفئة" : "Category")
+                            </th>
+                            <th style="color: var(--primary); font-weight: 600; width: 150px; padding: 1rem;">
+                                @(isAr ? "الإجراءات" : "Actions")
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in Model)
+                        {
+                            var imageUrl = !string.IsNullOrEmpty(product.ImageUrl) ? product.ImageUrl : "/images/placeholder-product.png";
+                            var categoryName = isAr ? product.Category.NameAr : product.Category.NameEn;
+                            var categoryColor = categoryName == "Medicine" || categoryName == "الأدوية" ? "var(--primary)" : "var(--secondary)";
+                            
+                            <tr class="product-row" style="border-bottom: 1px solid var(--border); transition: background-color 0.2s ease;">
+                                <!-- Thumbnail Image -->
+                                <td style="padding: 1rem; vertical-align: middle;">
+                                    <img src="@imageUrl" 
+                                         alt="@product.NameEn" 
+                                         style="width: 48px; height: 48px; object-fit: cover; border-radius: var(--radius-sm);" />
+                                </td>
+
+                                <!-- Product Name -->
+                                <td class="product-name" style="padding: 1rem; vertical-align: middle;">
+                                    <strong style="color: var(--text);">@product.NameEn</strong>
+                                </td>
+
+                                <!-- Category Badge -->
+                                <td style="padding: 1rem; vertical-align: middle;">
+                                    <span class="badge" style="background-color: @categoryColor; color: white; padding: 0.4rem 0.8rem; border-radius: var(--radius-sm);">
+                                        @categoryName
+                                    </span>
+                                </td>
+
+                                <!-- Actions -->
+                                <td style="padding: 1rem; vertical-align: middle;">
+                                    <a asp-action="Edit" asp-route-id="@product.Id" class="btn btn-sm" style="background-color: var(--secondary); color: white; border: none; border-radius: var(--radius-sm); padding: 0.4rem 0.8rem; font-size: 0.875rem;">
+                                        @(isAr ? "تعديل" : "Edit")
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@product.Id" class="btn btn-sm" style="background-color: var(--danger); color: white; border: none; border-radius: var(--radius-sm); padding: 0.4rem 0.8rem; font-size: 0.875rem;">
+                                        @(isAr ? "حذف" : "Delete")
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+</div>
+
+<!-- Client-side search script -->
+<script>
+    const searchInput = document.getElementById('searchInput');
+    const productsTable = document.getElementById('productsTable');
+    const productRows = document.querySelectorAll('.product-row');
+
+    if (searchInput) {
+        searchInput.addEventListener('keyup', function() {
+            const searchTerm = this.value.toLowerCase();
+
+            productRows.forEach(row => {
+                const productName = row.querySelector('.product-name').textContent.toLowerCase();
+                if (productName.includes(searchTerm)) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        });
+    }
+</script>

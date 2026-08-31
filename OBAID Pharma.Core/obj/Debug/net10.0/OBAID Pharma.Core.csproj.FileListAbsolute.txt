@@ -1,0 +1,16 @@
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.csproj.AssemblyReference.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.AssemblyInfoInputs.cache
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.AssemblyInfo.cs
+C:\Users\ahmed\OneDrive\Desktop\iti test chat ai\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.csproj.CoreCompileInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\bin\Debug\net10.0\OBAID Pharma.Core.deps.json
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\bin\Debug\net10.0\OBAID Pharma.Core.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\bin\Debug\net10.0\OBAID Pharma.Core.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.AssemblyInfoInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.AssemblyInfo.cs
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.csproj.CoreCompileInputs.cache
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\refint\OBAID Pharma.Core.dll
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\OBAID Pharma.Core.pdb
+D:\خالو محي\OBAID Pharma\OBAID Pharma.Core\obj\Debug\net10.0\ref\OBAID Pharma.Core.dll

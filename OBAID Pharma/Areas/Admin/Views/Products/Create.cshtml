@@ -1,0 +1,204 @@
+@using OBAID_Pharma.Areas.Admin.Models
+@model ProductCreateViewModel
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "إضافة منتج جديد" : "Create Product";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Page Title -->
+    <h1 class="mb-4">@(isAr ? "إضافة منتج جديد" : "Create Product")</h1>
+
+    <!-- Form Card (Centered) -->
+    <div class="card" style="max-width: 720px; margin: 0 auto; background: var(--surface); border-radius: var(--radius-md); box-shadow: var(--shadow-md-new); padding: 2rem; border: 1px solid var(--border);">
+        
+        <form asp-action="Create" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <!-- Product Name and Category Row (Two Columns on Desktop) -->
+            <div class="row">
+                <!-- Product Name -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="NameEn" class="form-label">@(isAr ? "اسم المنتج" : "Product Name")</label>
+                    <input asp-for="NameEn" class="form-control" placeholder="@(isAr ? "أدخل اسم المنتج" : "Enter product name")" required />
+                    <span asp-validation-for="NameEn" class="text-danger small d-block mt-1"></span>
+                </div>
+
+                <!-- Category -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CategoryId" class="form-label">@(isAr ? "الفئة" : "Category")</label>
+                    <select asp-for="CategoryId" class="form-select" required>
+                        <option value="">@(isAr ? "-- اختر فئة --" : "-- Select a category --")</option>
+                        @foreach (var item in (SelectList)ViewData["CategoryId"])
+                        {
+                            <option value="@item.Value">@item.Text</option>
+                        }
+                    </select>
+                    <span asp-validation-for="CategoryId" class="text-danger small d-block mt-1"></span>
+                </div>
+            </div>
+
+            <!-- Description -->
+            <div class="mb-3">
+                <label asp-for="DescriptionEn" class="form-label">@(isAr ? "الوصف (اختياري)" : "Description (Optional)")</label>
+                <textarea asp-for="DescriptionEn" class="form-control" rows="3" placeholder="@(isAr ? "أدخل وصفاً للمنتج" : "Enter product description")"></textarea>
+                <span asp-validation-for="DescriptionEn" class="text-danger small d-block mt-1"></span>
+            </div>
+
+            <!-- Image Upload Drop Zone -->
+            <div class="mb-3">
+                <label for="ImageFile" class="form-label">@(isAr ? "صورة المنتج" : "Product Image")</label>
+                
+                <!-- Drop Zone -->
+                <div id="dropZone" 
+                     style="border: 2px dashed var(--border); border-radius: var(--radius-sm); padding: 2rem; text-align: center; cursor: pointer; transition: background-color 0.3s ease, border-color 0.3s ease; background-color: var(--background);">
+                    
+                    <!-- Placeholder Content (hidden when file is selected) -->
+                    <div id="placeholderContent">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="bi bi-cloud-upload"></i>
+                        </div>
+                        <p class="mb-1" style="font-weight: 500; color: var(--text);">
+                            @(isAr ? "انقر لتحميل أو اسحب وأفلت" : "Click to upload or drag and drop")
+                        </p>
+                        <p class="mb-0 small" style="color: var(--muted);">
+                            @(isAr ? "الحد الأقصى للحجم: 5 MB. الصيغ المدعومة: JPG, PNG, WEBP" : "Max size: 5 MB. Supported formats: JPG, PNG, WEBP")
+                        </p>
+                    </div>
+
+                    <!-- File Preview Content (hidden initially) -->
+                    <div id="filePreviewContent" style="display: none;">
+                        <div id="thumbnailContainer" style="margin-bottom: 1rem;">
+                            <img id="filePreviewImage" style="max-width: 120px; max-height: 120px; object-fit: cover; border-radius: var(--radius-sm); border: 1px solid var(--border);" />
+                        </div>
+                        <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 1rem;">
+                            <i class="bi bi-check-circle-fill" style="color: var(--primary); font-size: 1.2rem;"></i>
+                            <span id="fileNameDisplay" style="color: var(--text); font-weight: 500; word-break: break-all;"></span>
+                        </div>
+                        <button type="button" id="clearFileButton" class="btn btn-sm" style="background-color: var(--muted); color: white; border: none; border-radius: var(--radius-sm); padding: 0.3rem 0.8rem;">
+                            @(isAr ? "تغيير" : "Change")
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hidden File Input -->
+                <input type="file" id="ImageFile" name="ImageFile" class="form-control" accept="image/*" required style="display: none;" />
+                
+                <!-- Error Message -->
+                <span class="text-danger" id="imageError"></span>
+            </div>
+
+            <!-- Buttons -->
+            <div class="d-flex gap-2 mt-4">
+                <button type="submit" class="btn" style="background-color: var(--primary); color: white; border: none; border-radius: var(--radius-md); padding: 0.6rem 1.5rem; font-weight: 500;">
+                    @(isAr ? "إنشاء المنتج" : "Create Product")
+                </button>
+                <a asp-action="Index" class="btn" style="background-color: var(--surface); color: var(--muted); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 0.6rem 1.5rem; font-weight: 500; text-decoration: none;">
+                    @(isAr ? "إلغاء" : "Cancel")
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        const dropZone = document.getElementById('dropZone');
+        const imageFile = document.getElementById('ImageFile');
+        const imageError = document.getElementById('imageError');
+        const placeholderContent = document.getElementById('placeholderContent');
+        const filePreviewContent = document.getElementById('filePreviewContent');
+        const fileNameDisplay = document.getElementById('fileNameDisplay');
+        const filePreviewImage = document.getElementById('filePreviewImage');
+        const clearFileButton = document.getElementById('clearFileButton');
+        const maxSize = 5 * 1024 * 1024; // 5 MB
+        const allowedExtensions = ['jpg', 'jpeg', 'png', 'webp'];
+
+        // Click to browse
+        dropZone.addEventListener('click', () => {
+            if (imageFile.files.length === 0) {
+                imageFile.click();
+            }
+        });
+
+        // Drag and drop events
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.style.borderColor = 'var(--primary)';
+            dropZone.style.backgroundColor = 'rgba(27, 122, 77, 0.05)';
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.style.borderColor = 'var(--border)';
+            dropZone.style.backgroundColor = 'var(--background)';
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.style.borderColor = 'var(--border)';
+            dropZone.style.backgroundColor = 'var(--background)';
+            
+            if (e.dataTransfer.files.length) {
+                imageFile.files = e.dataTransfer.files;
+                validateAndPreviewFile();
+            }
+        });
+
+        // File input change event
+        imageFile.addEventListener('change', validateAndPreviewFile);
+
+        // Clear file button
+        clearFileButton.addEventListener('click', (e) => {
+            e.preventDefault();
+            imageFile.value = '';
+            imageError.textContent = '';
+            placeholderContent.style.display = '';
+            filePreviewContent.style.display = 'none';
+            filePreviewImage.src = '';
+        });
+
+        function validateAndPreviewFile() {
+            const file = imageFile.files[0];
+            imageError.textContent = '';
+
+            if (file) {
+                // Check file size
+                if (file.size > maxSize) {
+                    imageError.textContent = '@(isAr ? "حجم الملف يتجاوز 5 MB" : "File size exceeds 5 MB")';
+                    imageFile.value = '';
+                    placeholderContent.style.display = '';
+                    filePreviewContent.style.display = 'none';
+                    return;
+                }
+
+                // Check file extension
+                const ext = file.name.split('.').pop().toLowerCase();
+                if (!allowedExtensions.includes(ext)) {
+                    imageError.textContent = '@(isAr ? "صيغة الملف غير مدعومة. استخدم JPG أو PNG أو WEBP" : "File format not supported. Use JPG, PNG or WEBP")';
+                    imageFile.value = '';
+                    placeholderContent.style.display = '';
+                    filePreviewContent.style.display = 'none';
+                    return;
+                }
+
+                // Validation passed - show preview
+                fileNameDisplay.textContent = file.name;
+                
+                // Generate thumbnail
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    filePreviewImage.src = e.target.result;
+                    placeholderContent.style.display = 'none';
+                    filePreviewContent.style.display = '';
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+    </script>
+}

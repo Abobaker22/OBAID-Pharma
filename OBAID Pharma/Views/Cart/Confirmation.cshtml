@@ -1,0 +1,126 @@
+@using OBAID_Pharma.Core.Entities
+@using OBAID_Pharma.Web.Extensions
+@model Order
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "تأكيد الطلب" : "Order Confirmation";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <!-- Success Header -->
+    <div class="mb-4">
+        <div class="card-elevated p-4 text-center" style="border-left: 5px solid var(--brand-accent);">
+            <div style="font-size: 3rem; color: var(--brand-accent); margin-bottom: 1rem;">✓</div>
+            <h2 style="color: var(--brand-primary); font-weight: 700; margin-bottom: 0.5rem;">
+                @(isAr ? "تم استقبال طلبك بنجاح" : "Your Order Has Been Received")
+            </h2>
+            <p style="color: var(--brand-gray); margin: 0;">
+                @(isAr ? "شكراً لتعاملك معنا. سيتم معالجة طلبك قريباً." : "Thank you for your order. We'll process it shortly.")
+            </p>
+        </div>
+    </div>
+
+    <!-- Order Details Card -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-6">
+            <div class="card-elevated p-4">
+                <h5 style="color: var(--brand-primary); font-weight: 700; margin-bottom: 1rem;">
+                    @(isAr ? "معلومات الطلب" : "Order Information")
+                </h5>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li class="mb-3 pb-3" style="border-bottom: 1px solid #e5e7eb;">
+                        <small style="color: var(--brand-gray);">@(isAr ? "رقم الطلب" : "Order ID")</small><br />
+                        <strong style="color: var(--brand-dark); font-size: 1.1rem;">#@Model.Id</strong>
+                    </li>
+                    <li class="mb-3 pb-3" style="border-bottom: 1px solid #e5e7eb;">
+                        <small style="color: var(--brand-gray);">@(isAr ? "تاريخ الطلب" : "Order Date")</small><br />
+                        <strong style="color: var(--brand-dark);">@Model.OrderDate.ToString("yyyy-MM-dd HH:mm")</strong>
+                    </li>
+                    <li>
+                        <small style="color: var(--brand-gray);">@(isAr ? "الحالة" : "Status")</small><br />
+                        <span class="badge" style="background-color: var(--brand-accent); color: white; padding: 0.5rem 0.75rem;">
+                            @Model.Status
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card-elevated p-4">
+                <h5 style="color: var(--brand-primary); font-weight: 700; margin-bottom: 1rem;">
+                    @(isAr ? "عنوان الشحن" : "Shipping Address")
+                </h5>
+                <p style="color: var(--brand-dark); margin: 0; line-height: 1.6;">
+                    @Model.ShippingAddress
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Items Table -->
+    <div class="card-elevated p-4 mb-4">
+        <h5 style="color: var(--brand-primary); font-weight: 700; margin-bottom: 1.5rem;">
+            @(isAr ? "تفاصيل المنتجات" : "Order Items")
+        </h5>
+        <div class="table-responsive">
+            <table class="table table-sm mb-0">
+                <thead style="background-color: var(--brand-light-bg);">
+                    <tr>
+                        <th style="color: var(--brand-dark); font-weight: 600; border: none;">
+                            @(isAr ? "المنتج" : "Product")
+                        </th>
+                        <th style="color: var(--brand-dark); font-weight: 600; border: none; text-align: center;">
+                            @(isAr ? "السعر" : "Price")
+                        </th>
+                        <th style="color: var(--brand-dark); font-weight: 600; border: none; text-align: center;">
+                            @(isAr ? "الكمية" : "Qty")
+                        </th>
+                        <th style="color: var(--brand-dark); font-weight: 600; border: none; text-align: @(isAr ? "left" : "right");">
+                            @(isAr ? "الإجمالي" : "Subtotal")
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.Items)
+                    {
+                        var productName = isAr ? item.Product.NameAr : item.Product.NameEn;
+                        var itemTotal = item.PricePerPackage * item.PackageQuantity;
+                        <tr style="border-bottom: 1px solid #e5e7eb;">
+                            <td style="color: var(--brand-dark); padding: 0.75rem 0;">@productName</td>
+                            <td style="color: var(--brand-gray); padding: 0.75rem 0; text-align: center;">
+                                @item.PricePerPackage.FormatEgp(isAr)
+                            </td>
+                            <td style="color: var(--brand-gray); padding: 0.75rem 0; text-align: center;">
+                                @item.PackageQuantity
+                            </td>
+                            <td style="color: var(--brand-primary); font-weight: 600; padding: 0.75rem 0; text-align: @(isAr ? "left" : "right");">
+                                @itemTotal.FormatEgp(isAr)
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot>
+                    <tr style="border-top: 2px solid var(--brand-primary);">
+                        <td colspan="3" style="color: var(--brand-dark); font-weight: 700; padding: 1rem 0;">
+                            @(isAr ? "الإجمالي النهائي" : "Order Total")
+                        </td>
+                        <td style="color: var(--brand-accent); font-weight: 700; font-size: 1.2rem; padding: 1rem 0; text-align: @(isAr ? "left" : "right");">
+                            @Model.Items.Sum(i => i.PricePerPackage * i.PackageQuantity).FormatEgp(isAr)
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="d-grid gap-2 gap-md-3" style="grid-template-columns: 1fr 1fr;">
+        <a asp-controller="Products" asp-action="Index" class="btn btn-brand" style="padding: 0.75rem; font-weight: 600;">
+            @(isAr ? "العودة للمتجر" : "Continue Browsing")
+        </a>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary" style="padding: 0.75rem; font-weight: 600;">
+            @(isAr ? "الصفحة الرئيسية" : "Home")
+        </a>
+    </div>
+</div>

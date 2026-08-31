@@ -1,0 +1,135 @@
+﻿@using OBAID_Pharma.Web.Extensions
+@using OBAID_Pharma.Web.Models
+@model List<CartItem>
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "تسجيل الطلب" : "Checkout";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <div class="mb-4">
+        <h1 style="color: var(--brand-primary); font-weight: 700;">
+            @(isAr ? "تسجيل الطلب" : "Order Details")
+        </h1>
+        <p class="text-muted">
+            @(isAr ? "يرجى ملء بيانات الصيدلية لإتمام الطلب" : "Please provide your pharmacy details to complete your order")
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Order Items Summary (Left) -->
+        <div class="col-lg-5">
+            <div class="card-elevated p-4">
+                <h5 style="color: var(--brand-primary); font-weight: 700; margin-bottom: 1.5rem;">
+                    @(isAr ? "ملخص الطلب" : "Order Summary")
+                </h5>
+                
+                <div style="border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem;">
+                    @foreach (var item in Model)
+                    {
+                        <div class="d-flex justify-content-between mb-2">
+                            <span style="color: var(--brand-dark);">
+                                @(isAr ? item.NameAr : item.NameEn)
+                            </span>
+                            <span style="color: var(--brand-gray);">x@item.PackageQuantity</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3" style="border-bottom: 1px solid #f3f4f6; padding-bottom: 0.75rem;">
+                            <small style="color: var(--brand-gray);"></small>
+                            <small style="color: var(--brand-primary); font-weight: 600;">
+                                @item.Subtotal.FormatEgp(isAr)
+                            </small>
+                        </div>
+                    }
+                </div>
+
+                <div class="d-flex justify-content-between pt-2">
+                    <strong style="color: var(--brand-dark);">@(isAr ? "الإجمالي" : "Total")</strong>
+                    <strong style="color: var(--brand-accent); font-size: 1.2rem;">
+                        @Model.Sum(i => i.Subtotal).FormatEgp(isAr)
+                    </strong>
+                </div>
+            </div>
+        </div>
+
+        <!-- Checkout Form (Right) -->
+        <div class="col-lg-7">
+            <div class="card-elevated p-4">
+                <h5 style="color: var(--brand-primary); font-weight: 700; margin-bottom: 1.5rem;">
+                    @(isAr ? "بيانات الصيدلية" : "Pharmacy Information")
+                </h5>
+
+                <form asp-action="Checkout" method="post">
+                    <!-- Pharmacy Name -->
+                    <div class="mb-3">
+                        <label for="pharmacyName" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                            @(isAr ? "اسم الصيدلية" : "Pharmacy Name") <span class="text-danger">*</span>
+                        </label>
+                        <input type="text" id="pharmacyName" name="pharmacyName" class="form-control" 
+                               placeholder="@(isAr ? "أدخل اسم الصيدلية" : "Enter pharmacy name")" 
+                               required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;" />
+                    </div>
+
+                    <!-- Contact Person Name -->
+                    <div class="mb-3">
+                        <label for="contactPersonName" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                            @(isAr ? "اسم الشخص المسؤول" : "Contact Person Name") <span class="text-danger">*</span>
+                        </label>
+                        <input type="text" id="contactPersonName" name="contactPersonName" class="form-control" 
+                               placeholder="@(isAr ? "أدخل اسم المسؤول" : "Enter contact person name")" 
+                               required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;" />
+                    </div>
+
+                    <!-- License Number -->
+                    <div class="mb-3">
+                        <label for="licenseNumber" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                            @(isAr ? "رقم الترخيص" : "License Number") <span class="text-danger">*</span>
+                        </label>
+                        <input type="text" id="licenseNumber" name="licenseNumber" class="form-control" 
+                               placeholder="@(isAr ? "أدخل رقم الترخيص" : "Enter license number")" 
+                               required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;" />
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                            @(isAr ? "البريد الإلكتروني" : "Email") <span class="text-danger">*</span>
+                        </label>
+                        <input type="email" id="email" name="email" class="form-control" 
+                               placeholder="@(isAr ? "أدخل البريد الإلكتروني" : "Enter email address")" 
+                               required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;" />
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="mb-3">
+                        <label for="phone" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                            @(isAr ? "رقم الهاتف" : "Phone Number") <span class="text-danger">*</span>
+                        </label>
+                        <input type="tel" id="phone" name="phone" class="form-control" 
+                               placeholder="@(isAr ? "أدخل رقم الهاتف" : "Enter phone number")" 
+                               required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;" />
+                    </div>
+
+                    <!-- Address -->
+                    <div class="mb-4">
+                        <label for="address" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                            @(isAr ? "العنوان" : "Address") <span class="text-danger">*</span>
+                        </label>
+                        <textarea id="address" name="address" class="form-control" rows="3" 
+                                  placeholder="@(isAr ? "أدخل العنوان الكامل" : "Enter complete address")" 
+                                  required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;"></textarea>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-brand" style="padding: 0.75rem; font-weight: 600;">
+                            @(isAr ? "تأكيد الطلب" : "Place Order")
+                        </button>
+                        <a asp-action="Index" class="btn btn-outline-secondary" style="padding: 0.75rem;">
+                            @(isAr ? "العودة للعربة" : "Back to Cart")
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

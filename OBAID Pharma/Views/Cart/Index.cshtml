@@ -1,0 +1,97 @@
+﻿@using OBAID_Pharma.Web.Models
+@using OBAID_Pharma.Web.Extensions
+@model List<CartItem>
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "عربة التسوق" : "Your Cart";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <div class="mb-4">
+        <h1 style="color: var(--brand-primary); font-weight: 700;">
+            @(isAr ? "عربة التسوق" : "Your Cart")
+        </h1>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="card-elevated p-5 text-center">
+            <p style="color: var(--brand-gray); font-size: 1.1rem; margin: 0;">
+                @(isAr ? "العربة فارغة" : "Your cart is empty")
+            </p>
+            <a asp-controller="Products" asp-action="Index" class="btn btn-brand mt-3">
+                @(isAr ? "استكشف المنتجات" : "Browse Products")
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="card-elevated p-4">
+            <!-- Cart Items -->
+            @foreach (var item in Model)
+            {
+                <div class="d-flex justify-content-between align-items-center mb-3 pb-3" style="border-bottom: 1px solid #e5e7eb;">
+                    <div style="flex: 1;">
+                        <h6 class="mb-1" style="color: var(--brand-dark); font-weight: 600;">
+                            @(isAr ? item.NameAr : item.NameEn)
+                        </h6>
+                        <small class="text-muted">
+                            @(isAr ? "السعر لكل عبوة" : "Price per package"): @item.PricePerPackage.FormatEgp(isAr)
+                        </small>
+                    </div>
+
+                    <!-- Quantity Update Form -->
+                    <form asp-action="UpdateQuantity" method="post" class="d-flex align-items-center gap-2" style="margin: 0 1rem;">
+                        <input type="hidden" name="productId" value="@item.ProductId" />
+                        <label for="qty-@item.ProductId" class="form-label mb-0 small" style="color: var(--brand-gray);">
+                            @(isAr ? "العدد" : "Qty")
+                        </label>
+                        <input type="number" id="qty-@item.ProductId" name="packageQuantity" min="1" value="@item.PackageQuantity" 
+                               style="width: 70px; border: 1px solid #e5e7eb; border-radius: 6px; padding: 0.5rem;" />
+                        <button type="submit" class="btn btn-sm btn-outline-secondary" style="white-space: nowrap;">
+                            @(isAr ? "تحديث" : "Update")
+                        </button>
+                    </form>
+
+                    <!-- Subtotal -->
+                    <div style="text-align: @(isAr ? "left" : "right"); min-width: 120px;">
+                        <strong style="color: var(--brand-primary); font-size: 1.1rem;">
+                            @item.Subtotal.FormatEgp(isAr)
+                        </strong>
+                    </div>
+
+                    <!-- Remove Button -->
+                    <form asp-action="Remove" method="post" style="margin-left: 1rem;">
+                        <input type="hidden" name="productId" value="@item.ProductId" />
+                        <button type="submit" class="btn btn-sm btn-outline-danger" 
+                                title="@(isAr ? "إزالة" : "Remove")" style="padding: 0.4rem 0.6rem;">
+                            ✕
+                        </button>
+                    </form>
+                </div>
+            }
+
+            <!-- Cart Summary -->
+            <div class="pt-3 mt-3" style="border-top: 2px solid var(--brand-primary);">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h5 style="color: var(--brand-dark); font-weight: 700; margin: 0;">
+                        @(isAr ? "الإجمالي النهائي" : "Total")
+                    </h5>
+                    <h3 style="color: var(--brand-accent); font-weight: 700; margin: 0;">
+                        @Model.Sum(i => i.Subtotal).FormatEgp(isAr)
+                    </h3>
+                </div>
+
+                <!-- Checkout Button -->
+                <a asp-action="Checkout" class="btn btn-brand w-100" style="padding: 0.75rem; font-weight: 600;">
+                    @(isAr ? "إتمام الطلب" : "Proceed to Checkout")
+                </a>
+
+                <!-- Continue Shopping Link -->
+                <a asp-controller="Products" asp-action="Index" class="btn btn-outline-secondary w-100 mt-2">
+                    @(isAr ? "استكمال التسوق" : "Continue Shopping")
+                </a>
+            </div>
+        </div>
+    }
+</div>

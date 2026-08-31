@@ -1,0 +1,29 @@
+@using OBAID_Pharma.Core.Entities
+@model Product
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? Model.NameAr : Model.NameEn;
+}
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="@Model.ImageUrl" class="img-fluid" alt="@(isAr ? Model.NameAr : Model.NameEn)" />
+        </div>
+        <div class="col-md-6">
+            <h1>@(isAr ? Model.NameAr : Model.NameEn)</h1>
+            <p class="text-muted">@(Model.Category != null ? (isAr ? Model.Category.NameAr : Model.Category.NameEn) : "")</p>
+            
+            <h4>@(isAr ? "الوصف" : "Description")</h4>
+            <p>@(isAr ? Model.DescriptionAr : Model.DescriptionEn)</p>
+
+            @if (!string.IsNullOrEmpty(isAr ? Model.PackageDescriptionAr : Model.PackageDescriptionEn))
+            {
+                <h5>@(isAr ? "تفاصيل العبوة" : "Package Details")</h5>
+                <p>@(isAr ? Model.PackageDescriptionAr : Model.PackageDescriptionEn)</p>
+                <p><strong>@(isAr ? "الوحدات لكل عبوة" : "Units Per Package"):</strong> @Model.UnitsPerPackage</p>
+            }
+
+            <a asp-action="Index" class="btn btn-secondary mt-3">@(isAr ? "العودة" : "Back")</a>
+        </div>
+    </div>
+</div>

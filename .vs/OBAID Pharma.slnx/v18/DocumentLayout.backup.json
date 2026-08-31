@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{825ECDB0-7F5F-EFDE-0399-05FDFE6CAE64}|OBAID Pharma.Core\\OBAID Pharma.Core.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{825ECDB0-7F5F-EFDE-0399-05FDFE6CAE64}|OBAID Pharma.Core\\OBAID Pharma.Core.csproj|solutionrelative:obaid pharma.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07C363B1-4CB9-BD89-563F-B58A5605F29F}|OBAID Pharma.Infrastructure\\OBAID Pharma.Infrastructure.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07C363B1-4CB9-BD89-563F-B58A5605F29F}|OBAID Pharma.Infrastructure\\OBAID Pharma.Infrastructure.csproj|solutionrelative:obaid pharma.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\areas\\admin\\models\\productcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\areas\\admin\\models\\productcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\areas\\admin\\models\\producteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\areas\\admin\\models\\producteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\controllers\\culturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\controllers\\culturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|d:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\obaid pharma\\obaid pharma\\extensions\\priceformatterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18C04B73-0D2A-CCF2-555B-B31B6CF35BC0}|OBAID Pharma\\OBAID Pharma.Web.csproj|solutionrelative:obaid pharma\\extensions\\priceformatterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "OBAID Pharma\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAYwFwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-31T17:40:28.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "OBAID Pharma\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:25:46.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "OBAID Pharma\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAADwv8wAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-31T13:25:35.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Program.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Program.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Program.cs",
+              "RelativeToolTip": "OBAID Pharma\\Program.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAkwJwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:15:27.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\appsettings.json",
+              "RelativeDocumentMoniker": "OBAID Pharma\\appsettings.json",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\appsettings.json",
+              "RelativeToolTip": "OBAID Pharma\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-31T13:26:25.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma.Core\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma.Core\\Entities\\Product.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma.Core\\Entities\\Product.cs",
+              "RelativeToolTip": "OBAID Pharma.Core\\Entities\\Product.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:47:01.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "OBAID Pharma\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-31T14:43:09.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductCreateViewModel.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Models\\ProductCreateViewModel.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Areas\\Admin\\Models\\ProductCreateViewModel.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Models\\ProductCreateViewModel.cs",
+              "RelativeToolTip": "OBAID Pharma\\Areas\\Admin\\Models\\ProductCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T14:41:37.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "OBAID Pharma\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAlwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:24:24.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductEditViewModel.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Models\\ProductEditViewModel.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Areas\\Admin\\Models\\ProductEditViewModel.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Areas\\Admin\\Models\\ProductEditViewModel.cs",
+              "RelativeToolTip": "OBAID Pharma\\Areas\\Admin\\Models\\ProductEditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T14:41:49.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "OBAID Pharma.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA5wC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T14:43:34.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OBAID Pharma\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswC4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-31T13:39:55.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\CartController.cs",
+              "RelativeToolTip": "OBAID Pharma\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:23:48.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CultureController.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\CultureController.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Controllers\\CultureController.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\CultureController.cs",
+              "RelativeToolTip": "OBAID Pharma\\Controllers\\CultureController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:23:47.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OBAID Pharma\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:23:44.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "OBAID Pharma\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:23:39.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PriceFormatterExtensions.cs",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Extensions\\PriceFormatterExtensions.cs",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Extensions\\PriceFormatterExtensions.cs",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Extensions\\PriceFormatterExtensions.cs",
+              "RelativeToolTip": "OBAID Pharma\\Extensions\\PriceFormatterExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T13:18:38.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "OBAID Pharma\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "D:\\\u062E\u0627\u0644\u0648 \u0645\u062D\u064A\\OBAID Pharma\\OBAID Pharma\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "OBAID Pharma\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwC8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-31T13:15:19.479Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

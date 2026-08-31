@@ -1,0 +1,68 @@
+@using OBAID_Pharma.Core.Entities
+@model Product
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "حذف المنتج" : "Delete Product";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <h1>@(isAr ? "حذف المنتج" : "Delete Product")</h1>
+
+    <div class="alert alert-danger" role="alert">
+        @(isAr ? "هل أنت متأكد من رغبتك في حذف هذا المنتج؟ هذا الإجراء لا يمكن التراجع عنه." : "Are you sure you want to delete this product? This action cannot be undone.")
+    </div>
+
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card mb-4">
+                <div class="card-body">
+                    <dl class="row">
+                        <dt class="col-sm-3">@(isAr ? "الاسم" : "Product Name")</dt>
+                        <dd class="col-sm-9">@Model.NameEn</dd>
+
+                        <dt class="col-sm-3">@(isAr ? "الوصف" : "Description")</dt>
+                        <dd class="col-sm-9">
+                            @if (!string.IsNullOrEmpty(Model.DescriptionEn))
+                            {
+                                @Model.DescriptionEn
+                            }
+                            else
+                            {
+                                <span class="text-muted">@(isAr ? "(لم يتم توفير وصف)" : "(Not provided)")</span>
+                            }
+                        </dd>
+
+                        <dt class="col-sm-3">@(isAr ? "الفئة" : "Category")</dt>
+                        <dd class="col-sm-9">@(isAr ? Model.Category.NameAr : Model.Category.NameEn)</dd>
+
+                        <dt class="col-sm-3">@(isAr ? "الصورة" : "Image")</dt>
+                        <dd class="col-sm-9">
+                            @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                            {
+                                <div style="margin-top: 0.5rem;">
+                                    <img src="@Model.ImageUrl" 
+                                         alt="@Model.NameEn" 
+                                         style="max-width: 250px; max-height: 250px; border-radius: 8px; object-fit: cover;" />
+                                </div>
+                            }
+                            else
+                            {
+                                <span class="text-muted">@(isAr ? "(لا توجد صورة)" : "(No image available)")</span>
+                            }
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+
+            <form asp-action="Delete" method="post" class="d-inline">
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger">
+                    @(isAr ? "نعم، احذف" : "Yes, Delete")
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">
+                    @(isAr ? "إلغاء" : "Cancel")
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

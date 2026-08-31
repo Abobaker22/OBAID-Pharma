@@ -1,0 +1,7 @@
+# Ignore appsettings containing sensitive keys or local secrets
+appsettings.json
+appsettings.Secrets.json
+appsettings.*.json
+
+# If you still want the base config in Git, un-ignore it:
+!appsettings.json

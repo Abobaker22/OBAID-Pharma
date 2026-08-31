@@ -1,0 +1,140 @@
+﻿@using OBAID_Pharma.Core.Entities
+@model List<Product>
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "المنتجات" : "Products";
+    var categories = (List<Category>)ViewBag.Categories;
+    var selectedCategoryId = (int?)ViewBag.SelectedCategoryId;
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Page Header Banner -->
+    <div class="mb-5" style="background: linear-gradient(135deg, var(--brand-primary-light) 0%, var(--brand-secondary-light) 100%); padding: 3rem 0; border-radius: var(--radius-lg);">
+        <div class="container">
+            <h1 style="color: var(--brand-primary); font-size: 2.5rem; margin-bottom: 0.5rem;">
+                @(isAr ? "المنتجات" : "Our Products")
+            </h1>
+            <p class="text-muted mb-0">
+                @(isAr ? "تصفح مجموعتنا الكاملة من الأدوية والفيتامينات ومستحضرات التجميل" : "Browse our complete range of medicines, vitamins, and cosmetics")
+            </p>
+        </div>
+    </div>
+
+    <!-- Category Filter Buttons -->
+    <div class="mb-5 d-flex flex-wrap gap-2 justify-content-@(isAr ? "end" : "start")">
+        <!-- All Products Button -->
+        <a href="@Url.Action("Index", "Products")" 
+           class="btn" 
+           style="@(selectedCategoryId == null 
+               ? "background-color: var(--primary); color: white; border: none; border-radius: 50px; padding: 0.5rem 1.5rem; font-weight: 500;" 
+               : "background-color: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 50px; padding: 0.5rem 1.5rem; font-weight: 500; transition: background-color 0.3s ease;")">
+            @(isAr ? "جميع المنتجات" : "All Products")
+        </a>
+
+        <!-- Category Buttons -->
+        @foreach (var category in categories)
+        {
+            <a href="@Url.Action("Index", "Products", new { categoryId = category.Id })"
+               class="btn"
+               style="@(selectedCategoryId == category.Id 
+                   ? "background-color: var(--primary); color: white; border: none; border-radius: 50px; padding: 0.5rem 1.5rem; font-weight: 500;" 
+                   : "background-color: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 50px; padding: 0.5rem 1.5rem; font-weight: 500; transition: background-color 0.3s ease;")">
+                @(isAr ? category.NameAr : category.NameEn)
+            </a>
+        }
+    </div>
+
+    <!-- Products Grid -->
+    @if (Model.Count == 0)
+    {
+        <div class="card p-5 text-center" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new);">
+            <h4 class="text-muted mb-3">
+                @(isAr ? "لا توجد منتجات في هذه الفئة" : "No products in this category")
+            </h4>
+            <p class="text-muted mb-4">
+                @(isAr ? "يرجى تجربة فئة مختلفة أو العودة لاحقاً" : "Try a different category or check back later")
+            </p>
+            <a asp-action="Index" class="btn" style="background-color: var(--primary); color: white; border: none; border-radius: var(--radius-md); display: inline-block; padding: 0.5rem 1.5rem;">
+                @(isAr ? "عرض جميع المنتجات" : "View All Products")
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="products-grid">
+            @foreach (var product in Model)
+            {
+                var imageUrl = !string.IsNullOrEmpty(product.ImageUrl) ? product.ImageUrl : "/images/placeholder-product.png";
+                var categoryName = isAr ? product.Category.NameAr : product.Category.NameEn;
+                var categoryColor = categoryName == "Medicine" || categoryName == "الأدوية" ? "var(--primary)" : "var(--secondary)";
+                
+                <div class="product-card">
+                    <div class="card h-100 d-flex flex-column overflow-hidden" style="border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm-new); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                        <!-- Product Image -->
+                        <div style="height: 200px; overflow: hidden; background-color: var(--background);">
+                            <img src="@imageUrl" 
+                                 alt="@(isAr ? product.NameAr : product.NameEn)" 
+                                 style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-md) var(--radius-md) 0 0;" />
+                        </div>
+
+                        <!-- Product Info -->
+                        <div class="p-4 flex-grow-1 d-flex flex-column">
+                            <!-- Category Badge -->
+                            <div class="mb-2">
+                                <span class="badge" style="background-color: @categoryColor; color: white; padding: 0.4rem 0.8rem; border-radius: var(--radius-sm);">
+                                    @categoryName
+                                </span>
+                            </div>
+
+                            <!-- Product Name -->
+                            <h5 class="mb-2" style="color: var(--primary); font-weight: 600;">
+                                @(isAr ? product.NameAr : product.NameEn)
+                            </h5>
+
+                            <!-- Package Description (if present) -->
+                            @if (!string.IsNullOrEmpty(isAr ? product.PackageDescriptionAr : product.PackageDescriptionEn))
+                            {
+                                <p class="small text-muted mb-3">
+                                    @(isAr ? product.PackageDescriptionAr : product.PackageDescriptionEn)
+                                </p>
+                            }
+
+                            <!-- View Details Button -->
+                            <a asp-action="Details" asp-route-id="@product.Id" 
+                               class="btn w-100 mt-auto" 
+                               style="background-color: var(--primary); color: white; border: none; border-radius: var(--radius-md); padding: 0.5rem 1rem; font-weight: 500; text-decoration: none;">
+                                @(isAr ? "التفاصيل" : "View Details")
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+<!-- CSS for responsive grid and hover effects -->
+<style>
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .product-card .card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md-new) !important;
+    }
+
+    /* Filter button hover effect for inactive state */
+    .btn[style*="var(--surface)"] {
+        cursor: pointer;
+    }
+
+    .btn[style*="var(--surface)"]:hover {
+        background-color: rgba(27, 122, 77, 0.1) !important;
+    }
+</style>

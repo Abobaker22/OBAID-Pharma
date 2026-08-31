@@ -1,0 +1,75 @@
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "دخول المسؤول" : "Admin Login";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background-color: var(--brand-light-bg);">
+    <div class="card-elevated p-5" style="max-width: 400px; width: 100%; border-radius: var(--radius);">
+        <div class="text-center mb-4">
+            <h2 style="color: var(--brand-primary); font-weight: 700; margin-bottom: 0.5rem;">
+                @(isAr ? "دخول المسؤول" : "Admin Login")
+            </h2>
+            <p class="text-muted small">
+                @(isAr ? "الوصول المحدود للمسؤولين فقط" : "Restricted access for administrators only")
+            </p>
+        </div>
+
+        <!-- Error Messages -->
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-danger" role="alert" style="border-radius: var(--radius); margin-bottom: 1.5rem;">
+                @foreach (var modelState in ViewData.ModelState.Values)
+                {
+                    @foreach (var error in modelState.Errors)
+                    {
+                        <p class="mb-0">@error.ErrorMessage</p>
+                    }
+                }
+            </div>
+        }
+
+        <!-- Login Form -->
+        <form method="post" asp-controller="Account" asp-action="Login" asp-area="Admin">
+            @Html.AntiForgeryToken()
+            
+            <!-- Pass returnUrl as hidden field -->
+            @if (!string.IsNullOrEmpty((string?)ViewData["ReturnUrl"]))
+            {
+                <input type="hidden" name="returnUrl" value="@ViewData["ReturnUrl"]" />
+            }
+
+            <!-- Username Field -->
+            <div class="mb-3">
+                <label for="username" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                    @(isAr ? "اسم المستخدم" : "Username")
+                </label>
+                <input type="text" class="form-control" id="username" name="username" 
+                       placeholder="@(isAr ? "أدخل اسم المستخدم" : "Enter username")" 
+                       required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;" />
+            </div>
+
+            <!-- Password Field -->
+            <div class="mb-4">
+                <label for="password" class="form-label" style="color: var(--brand-dark); font-weight: 500;">
+                    @(isAr ? "كلمة المرور" : "Password")
+                </label>
+                <input type="password" class="form-control" id="password" name="password" 
+                       placeholder="@(isAr ? "أدخل كلمة المرور" : "Enter password")" 
+                       required style="border-radius: 6px; border: 1px solid #e5e7eb; padding: 0.75rem;" />
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-brand w-100" style="padding: 0.75rem; font-weight: 600; border-radius: var(--radius);">
+                @(isAr ? "دخول" : "Sign In")
+            </button>
+        </form>
+
+        <!-- Security Notice -->
+        <div class="alert alert-warning mt-4 small" style="border-radius: 6px; background-color: #fef3c7; border: 1px solid #fcd34d;">
+            <strong>⚠️ @(isAr ? "تنبيه أمني" : "Security Notice"):</strong><br />
+            @(isAr 
+                ? "هذا نظام مؤقت بسيط. سيتم استبداله بنظام أمان حقيقي قبل الإطلاق العام." 
+                : "This is a temporary simple system. It will be replaced with real security before production launch.")
+        </div>
+    </div>
+</div>

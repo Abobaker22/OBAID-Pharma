@@ -1,0 +1,9 @@
+﻿@* Views/Shared/_LanguageSwitcher.cshtml *@
+@{
+    var currentCulture = System.Globalization.CultureInfo.CurrentUICulture.Name;
+}
+<form asp-area="" asp-controller="Culture" asp-action="SetCulture" method="get" class="d-inline">
+    <input type="hidden" name="returnUrl" value="@Context.Request.Path" />
+    <button type="submit" name="culture" value="en" class="btn btn-sm @(currentCulture == "en" ? "fw-bold" : "")">EN</button>
+    <button type="submit" name="culture" value="ar" class="btn btn-sm @(currentCulture == "ar" ? "fw-bold" : "")">AR</button>
+</form>

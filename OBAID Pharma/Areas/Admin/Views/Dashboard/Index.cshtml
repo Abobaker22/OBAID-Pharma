@@ -1,0 +1,89 @@
+@{
+    var isAr = System.Globalization.CultureInfo.CurrentUICulture.Name == "ar";
+    ViewData["Title"] = isAr ? "لوحة المسؤول" : "Admin Dashboard";
+}
+
+<div dir="@(isAr ? "rtl" : "ltr")">
+    <!-- Welcome Banner -->
+    <div class="mb-5" style="background: linear-gradient(135deg, var(--brand-primary-light) 0%, var(--brand-secondary-light) 100%); padding: 3rem; border-radius: var(--radius);">
+        <div class="container">
+            <h1 style="color: var(--brand-primary); font-size: 2rem; margin-bottom: 0.5rem;">
+                @(isAr ? "مرحباً بك في لوحة المسؤول" : "Welcome to Admin Dashboard")
+            </h1>
+            <p class="text-muted mb-0">
+                @(isAr ? "إدارة متجرك من هنا" : "Manage your store from here")
+            </p>
+        </div>
+    </div>
+
+    <!-- Management Sections -->
+    <div class="row g-4">
+        <!-- Products Management -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-elevated h-100 overflow-hidden" style="border-left: 4px solid var(--brand-primary);">
+                <div class="card-body">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">📦</div>
+                    <h5 class="card-title" style="color: var(--brand-primary);">
+                        @(isAr ? "إدارة المنتجات" : "Manage Products")
+                    </h5>
+                    <p class="card-text text-muted mb-3">
+                        @(isAr ? "أضف وعدل وحذف المنتجات من كتالوجك" : "Add, edit, and manage your products")
+                    </p>
+                    <a asp-action="Index" asp-controller="Products" class="btn btn-brand btn-sm">
+                        @(isAr ? "اذهب الى المنتجات" : "Go to Products")
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Future: Categories Management -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-elevated h-100 overflow-hidden" style="border-left: 4px solid var(--brand-secondary); opacity: 0.6;">
+                <div class="card-body">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">📂</div>
+                    <h5 class="card-title" style="color: var(--brand-secondary);">
+                        @(isAr ? "إدارة الفئات" : "Manage Categories")
+                    </h5>
+                    <p class="card-text text-muted mb-3">
+                        @(isAr ? "قريباً - أضف وتنظيم فئات المنتجات" : "Coming Soon - Organize product categories")
+                    </p>
+                    <button class="btn btn-secondary btn-sm" disabled>
+                        @(isAr ? "قريباً" : "Coming Soon")
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Future: Orders Management -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-elevated h-100 overflow-hidden" style="border-left: 4px solid var(--brand-accent); opacity: 0.6;">
+                <div class="card-body">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">📊</div>
+                    <h5 class="card-title" style="color: var(--brand-accent);">
+                        @(isAr ? "الطلبات والتقارير" : "Orders & Reports")
+                    </h5>
+                    <p class="card-text text-muted mb-3">
+                        @(isAr ? "قريباً - عرض الطلبات والإحصائيات" : "Coming Soon - View orders and analytics")
+                    </p>
+                    <button class="btn btn-secondary btn-sm" disabled>
+                        @(isAr ? "قريباً" : "Coming Soon")
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Stats Section (Optional for future) -->
+    <div class="row g-4 mt-5">
+        <div class="col-md-3">
+            <div class="card-elevated text-center p-4">
+                <div style="font-size: 2rem; color: var(--brand-primary); margin-bottom: 0.5rem;">📦</div>
+                <p class="text-muted small mb-0">@(isAr ? "إجمالي المنتجات" : "Total Products")</p>
+                <p style="font-size: 1.5rem; color: var(--brand-primary); font-weight: 600; margin: 0;">
+                    <!-- Will be populated with actual data -->
+                    -
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
