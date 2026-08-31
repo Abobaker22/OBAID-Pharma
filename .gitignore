@@ -1,7 +1,17 @@
-# Ignore appsettings containing sensitive keys or local secrets
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+
+# Configuration files
 appsettings.json
 appsettings.Secrets.json
 appsettings.*.json
 
-# If you still want the base config in Git, un-ignore it:
+# (Optional) Keep default appsettings in Git while ignoring local overrides:
 !appsettings.json

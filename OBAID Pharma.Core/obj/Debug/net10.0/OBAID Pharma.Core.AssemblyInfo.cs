@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OBAID Pharma.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22e7cde9e8ea0d5a7ed0c8cc719def36ecdef516")]
 [assembly: System.Reflection.AssemblyProductAttribute("OBAID Pharma.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OBAID Pharma.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
